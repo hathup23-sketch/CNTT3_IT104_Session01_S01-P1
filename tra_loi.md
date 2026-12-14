@@ -15,7 +15,7 @@
 - /phong-tu-hoc/index.html -> đường dẫn thư mục và tên tệp cần lấy trên máy chủ.
 # 3. Thông báo lỗi
 
-`ERR_FILE_NOT_FOUND`
+`ERR_FILE_NOT_FOUND_404`
 
 # 4. Lựa chọn địa chỉ dán lên bảng tin
 
