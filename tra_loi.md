@@ -4,7 +4,7 @@
 | :---: | :---: | :---: | :---: |
 | A | Chỉ máy có tệp ở đúng đường dẫn đó | Hiện trang web: "Đăng ký phòng tự học" | Chỉ máy có tệp tại đường dẫn đó mở được · hiện trang "Đăng ký phòng tự học" · đọc trực tiếp từ bộ nhớ/ổ cứng của máy đang mở, không đi qua mạng hay máy chủ. |
 | B | Bất kỳ ai có kết nối mạng | Hiện trang web: "Đăng ký phòng tự học" | Ai có kết nối mạng cũng mở được · hiện trang "Đăng ký phòng tự học" · dùng https:// gọi tới máy chủ kytucxa.example theo đúng đường dẫn /phong-tu-hoc/index.html và nhận trang web. |
-| C | Bất kỳ ai có kết nối mạng | Hiện trang thông báo lỗi | Ai có kết nối mạng cũng mở được · hiện trang báo lỗi · nối được máy chủ kytucxa.example nhưng tên tệp gõ thiếu e (indx.html thay vì index.html) nên không tìm thấy tài nguyên. |
+| C | Bất kỳ ai có kết nối mạng | Hiện trang thông báo lỗi | Ai có kết nối mạng cũng mở được · hiện trang báo lỗi, mã trạng thái máy chủ trả về là 404 · nối được máy chủ kytucxa.example nhưng tên tệp gõ thiếu e (indx.html thay vì index.html) nên không tìm thấy tài nguyên. |
 
 # 2. Tách địa chỉ thành 3 phần
 
